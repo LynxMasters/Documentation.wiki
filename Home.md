@@ -3,10 +3,27 @@
 
 **LynxMasters** is a group of software developers with interest in building modern web applications that allow users to interact and share in more centralized way.
 
-### Table Of Contents
-* [Design Overview](www.google.com)
-* [Developer Docs](www.google.com)
-* [Contributors](https://github.com/LynxMasters/Documentation/wiki/Home/_edit#contributors)
+# Table Of Contents
+* [Design Overview](https://github.com/LynxMasters/Documentation/wiki#design-overview)
+  - [Gantt Chart](https://github.com/LynxMasters/Documentation/wiki#gantt-chart)
+  - Use Cases
+  - Class Diagrams
+  - Database Diagrams
+  - Activity Diagrams
+  - Sequence Diagrams
+  - Prototype
+* [Developer Docs](https://github.com/LynxMasters/Documentation/wiki#contributors)
+* [Contributors](https://github.com/LynxMasters/Documentation/wiki#contributors)
+
+# Design Overview
+project description/overview goes here
+
+# Gantt Chart
+![Image](https://upload.wikimedia.org/wikipedia/en/7/73/Pert_example_gantt_chart.gif)
+
+# Developer Docs
+[See developer docs](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs)
+
 
 ### Contributors
 |  [![Nick Monty](https://i.imgur.com/zzcGOku.png?1)](https://github.com/nmonty9) | [![Tyler Corwin](https://avatars1.githubusercontent.com/u/22626343?s=80&v=4)](https://github.com/tylerdcorwin) | [![ianarsenault](https://avatars2.githubusercontent.com/u/12011826?s=80&v=4&s=40)](https://github.com/ianarsenault)  |  [![j-arsenault](https://avatars0.githubusercontent.com/u/11837811?s=80&v=4)](https://github.com/j-arsenault)   |
