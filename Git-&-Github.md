@@ -1,0 +1,1 @@
+Documentation on how to handle branches, pull requests, code reviews along with git commands
