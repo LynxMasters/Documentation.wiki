@@ -15,7 +15,7 @@
 * [API Documentation](https://github.com/LynxMasters/Documentation/wiki/API-Docs)
 * [Git & Github](https://github.com/LynxMasters/Documentation/wiki/Git-&-Github)
 * [Status Reports](https://github.com/LynxMasters/Documentation/wiki/Status-Reports)
-* [Developer Docs](https://github.com/LynxMasters/Documentation/wiki#contributors)
+* [Developer Docs](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs)
 * [Contributors](https://github.com/LynxMasters/Documentation/wiki#contributors)
 
 # Design Overview
@@ -23,9 +23,6 @@ project description/overview goes here
 
 # Gantt Chart
 ![Image](https://upload.wikimedia.org/wikipedia/en/7/73/Pert_example_gantt_chart.gif)
-
-# Developer Docs
-[See developer docs](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs)
 
 
 ### Contributors
