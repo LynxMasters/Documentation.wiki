@@ -31,8 +31,6 @@ Step 3 Request access token
 ### Documentation
 
 https://developer.twitter.com/en/docs/basics/authentication/overview/3-legged-oauth
-**
-
 
 ### Setup
 
