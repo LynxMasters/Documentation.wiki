@@ -1,3 +1,6 @@
+# Overview
+Below are weekly status reports including project timelines, status updates on progress, as well as in-depth examination on tasks completed by all team members each week.
+
 # Table Of Contents
 * [Week One](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-one)
 * [Week Two](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-two)
