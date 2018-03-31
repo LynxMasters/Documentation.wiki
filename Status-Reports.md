@@ -13,3 +13,27 @@ Below are weekly status reports including project timelines, status updates on p
 * [Week Nine](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-none)
 
 # Week One
+
+### Group Name
+
+### Project Summary
+
+### Team Members and Hours spent by each team member working on project
+
+### Tasks Accomplished this past week - Owner
+
+### Task for Next Week - Owner
+
+### Budget - Planned Time/Actual Time
+
+### Project Risks
+
+### Overdue Tasks
+
+### Issues
+
+### Follow Up Actions/Owner
+
+ 
+
+### Gantt Chart needs to be a “living document”
