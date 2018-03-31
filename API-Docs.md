@@ -6,13 +6,13 @@ Documentation on API's
 - Documentation
  https://www.instagram.com/developer/authentication/
 - Setup
-Step 1 GET code
+-Step 1 GET code
 GET https://api.instagram.com/oauth/authorize/?client_id=CLIENT-ID&redirect_uri=REDIRECT-URI&response_type=code
 
-Step 2 Receive code via your site
+-Step 2 Receive code via your site
 http://example.com/?code=CODE
 
-Step 3 Request access token
+-Step 3 Request access token
 POST https://api.instagram.com/oauth/access_token
 params 
 client_id= 'CLIENT_ID'
