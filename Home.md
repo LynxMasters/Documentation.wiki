@@ -12,6 +12,9 @@
   - Activity Diagrams
   - Sequence Diagrams
   - Prototype
+* [API Documentation](https://github.com/LynxMasters/Documentation/wiki/API-Docs)
+* [Git & Github](https://github.com/LynxMasters/Documentation/wiki/Git-&-Github)
+* [Status Reports](https://github.com/LynxMasters/Documentation/wiki/Status-Reports)
 * [Developer Docs](https://github.com/LynxMasters/Documentation/wiki#contributors)
 * [Contributors](https://github.com/LynxMasters/Documentation/wiki#contributors)
 
