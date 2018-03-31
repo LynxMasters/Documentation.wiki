@@ -12,10 +12,10 @@ Documentation on API's
 Step 1 GET code
 GET https://api.instagram.com/oauth/authorize/?client_id=CLIENT-ID&redirect_uri=REDIRECT-URI&response_type=code
 
--Step 2 Receive code via your site
+Step 2 Receive code via your site
 http://example.com/?code=CODE
 
--Step 3 Request access token
+Step 3 Request access token
 POST https://api.instagram.com/oauth/access_token
 params 
 client_id= 'CLIENT_ID'
@@ -64,6 +64,7 @@ The last response from twitter will include users information
 ## API Github Web application flow
 
 -Documentation 
+
 https://developer.github.com/apps/building-oauth-apps/authorization-options-for-oauth-apps/
 
 ## API Example
