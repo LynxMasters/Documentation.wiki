@@ -12,28 +12,74 @@ Below are weekly status reports including project timelines, status updates on p
 * [Week Eight](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-eight)
 * [Week Nine](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-none)
 
+# Project Summary
+Team LynxMasters is creating a social media hub application that will provide the ability to aggregate multiple social media platforms to one place. Allowing users to interact, like, comment, add friends, link accounts, and post to the users selected social media accounts. 
+
 # Week One
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | 20 |  
+| Jameson Arsenault | 14 |  
+| Tyler Corwin |  |  
+| Ian Arsenault | 14 |  
 
-### Group Name
-
-### Project Summary
-
-### Team Members and Hours spent by each team member working on project
 
 ### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Project Development (Decide what API’s we will start off with, what languages we will use)|Ian, Nick, Jameson, Tyler |
+| Refine the Project Proposal with any Feedback received from the professor | Ian, Nick, Jameson, Tyler |
+| Created github, twitter, and instagram oauth services | Nick |
+| Create Status Report Template & Create Week 2 Status Report | Jameson, Ian, Nick, Tyler |
+| Create a draft Gantt Chart | Jameson, Ian, Tyler, Nick |
+| Created WIKI and initial start of project documentation | Ian |
 
 ### Task for Next Week - Owner
 
+
+| Planned Tasks for Next Week |Task Owner |
+|:--: |:--:|
+| Begin prototyping of the UI (Wireframes only, showing main screens. Include screen navigation diagram.) | Tyler, Ian, Nick, Jameson |
+| Create Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) |Tyler, Ian, Nick, Jameson |
+| Modify UI prototypes based on Instructor feedback | Tyler, Ian, Nick, Jameson |
+| Update Wiki | Ian, Jameson |
+| Create dev accounts for each api service | Tyler, Ian, Nick, Jameson |
+
+
 ### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 3500 | | 
 
 ### Project Risks
 
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+
+
 ### Overdue Tasks
 
+
+| Overdue Tasks |
+| :--: |
+| None |
+
 ### Issues
+| Issues |
+| :--: |
+| None |
 
 ### Follow Up Actions/Owner
-
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
  
 
-### Gantt Chart needs to be a “living document”
+### Gantt Chart
+todo
