@@ -16,7 +16,7 @@ Step 2 Receive code via your site
 * `http://example.com/?code=CODE`
 
 Step 3 Request access token
-* `POST https://api.instagram.com/oauth/access_tokenparamsMS 
+* `POST https://api.instagram.com/oauth/access_tokenparamsMS` 
 * `client_id= 'CLIENT_ID'`
 * `client_secret= 'CLIENT_SECRET'`
 * `grant_type= authorization_code`
@@ -37,14 +37,14 @@ https://developer.twitter.com/en/docs/basics/authentication/overview/3-legged-oa
 ### Setup
 
 Step 1
-* POST https://api.twitter.com/oauth/request_token
+* `POST https://api.twitter.com/oauth/request_token`
 * Authorization header aka oauth 1.0
 * `oauth_callback: http://example.com/auth`
 * `oauth_consumer_key: 'CONSUMER_KEY'`
 * `oauth_consumer_secret: 'CONSUMER_SECRET'`
 
  Step 2 Verify Token and receive secret token
-* `POST 'https://api.twitter.com/oauth/authenticate'`
+* `POST https://api.twitter.com/oauth/authenticate`
 * Authorization header
 * `oauth_consumer_secret: 'CONSUMER_KEY'`
 * `oauth_token: response.oauth_token`
@@ -53,7 +53,7 @@ Step 1
 * `oauth_verifier: response.oauth_verifier`
 
 Step 3 Authenticate tokens and receive user data
-* `POST 'https://api.twitter.com/oauth/access_token'`
+* `POST https://api.twitter.com/oauth/access_token`
 * Authorization header
 * `oauth_consumer_key: 'CONSUMER_KEY'`
 * `oauth_consumer_secret: 'CONSUMER_SECRET'`
