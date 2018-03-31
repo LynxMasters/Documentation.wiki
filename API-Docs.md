@@ -4,9 +4,12 @@ Documentation on API's
 
 ## API Instagram  Sever-side (Explicit) Flow
 - Documentation
+
  https://www.instagram.com/developer/authentication/
-- Setup
--Step 1 GET code
+
+-Setup
+
+Step 1 GET code
 GET https://api.instagram.com/oauth/authorize/?client_id=CLIENT-ID&redirect_uri=REDIRECT-URI&response_type=code
 
 -Step 2 Receive code via your site
@@ -20,13 +23,16 @@ client_secret= 'CLIENT_SECRET'
 grant_type= authorization_code
 redirect_uri= http://example.com/auth
 code= response.code
+
 - Other details
 - Pertinent information for our application
 
 
 ## API Twitter 3-legged-oauth
 - Documentation
+
 https://developer.twitter.com/en/docs/basics/authentication/overview/3-legged-oauth
+
 -Setup
 
 Step 1
@@ -56,6 +62,7 @@ oauth_secret: response.oauth_secret
 The last response from twitter will include users information
 
 ## API Github Web application flow
+
 -Documentation 
 https://developer.github.com/apps/building-oauth-apps/authorization-options-for-oauth-apps/
 
