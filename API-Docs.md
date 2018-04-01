@@ -18,7 +18,7 @@ Step 2 Receive code via your site
 
 Step 3 Request access token
 * `POST https://api.instagram.com/oauth/access_token` 
-*PARAMS
+* PARAMS
 * `client_id= 'CLIENT_ID'`
 * `client_secret= 'CLIENT_SECRET'`
 * `grant_type= authorization_code`
