@@ -1,9 +1,9 @@
 Documentation on API's
 
 # Table Of Contents
-* [Instagram]()
-* [Twitter]()
-* [Github]()
+* [Instagram](https://github.com/LynxMasters/Documentation/wiki/API-Docs#api-instagram--sever-side-explicit-flow)
+* [Twitter](https://github.com/LynxMasters/Documentation/wiki/API-Docs#api-twitter-3-legged-oauth)
+* [Github](https://github.com/LynxMasters/Documentation/wiki/API-Docs#api-github-web-application-flow)
 
 ## API Instagram  Sever-side (Explicit) Flow
 ### Documentation
