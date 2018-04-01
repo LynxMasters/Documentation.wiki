@@ -1,6 +1,9 @@
-# TODO - UPDATE
-
 Documentation on API's
+
+# Table Of Contents
+* [Instagram]()
+* [Twitter]()
+* [Github]()
 
 ## API Instagram  Sever-side (Explicit) Flow
 ### Documentation
@@ -66,10 +69,3 @@ Step 3 Authenticate tokens and receive user data
 
 https://developer.github.com/apps/building-oauth-apps/authorization-options-for-oauth-apps/
 
-## API Example
-- Documentation
-- Setup
-- Other details
-- Pertinent information for our application
-
-TODO: List off steps to get set up on specific social media API/Developer tools to help others on team get easily set up to test / work together on problems
