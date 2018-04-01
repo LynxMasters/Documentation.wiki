@@ -19,7 +19,7 @@
 * [Contributors](https://github.com/LynxMasters/Documentation/wiki#contributors)
 
 # Design Overview
-project description/overview goes here
+Team LynxMasters is creating a social media hub application that will provide the ability to aggregate multiple social media platforms to one place. Allowing users to interact, like, comment, add friends, link accounts, and post to the users selected social media accounts. 
 
 # Gantt Chart
 [Link to Gantt Chart](https://app.smartsheet.com/b/publish?EQBCT=56c1305e30f84f67a831f96346066d2f)
