@@ -24,7 +24,7 @@ project description/overview goes here
 # Gantt Chart
 [Link to Gantt Chart](https://app.smartsheet.com/b/publish?EQBCT=56c1305e30f84f67a831f96346066d2f)
 ![Image](https://i.imgur.com/GTC8rww.png)
-![Image](https://i.imgur.com/4QJaQRh.png)
+![Image](https://i.imgur.com/EiVYQBB.png)
 
 
 ### Contributors
