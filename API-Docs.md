@@ -1,5 +1,3 @@
-Documentation on API's
-
 # Table Of Contents
 * [Instagram](https://github.com/LynxMasters/Documentation/wiki/API-Docs#api-instagram--sever-side-explicit-flow)
 * [Twitter](https://github.com/LynxMasters/Documentation/wiki/API-Docs#api-twitter-3-legged-oauth)
