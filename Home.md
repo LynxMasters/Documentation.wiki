@@ -22,7 +22,8 @@
 project description/overview goes here
 
 # Gantt Chart
-![Image](https://upload.wikimedia.org/wikipedia/en/7/73/Pert_example_gantt_chart.gif)
+[Link to Gantt Chart](https://app.smartsheet.com/b/publish?EQBCT=56c1305e30f84f67a831f96346066d2f)
+![Image](https://i.imgur.com/GTC8rww.png)
 
 
 ### Contributors
