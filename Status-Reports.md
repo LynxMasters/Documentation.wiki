@@ -33,6 +33,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Create Status Report Template & Create Week 2 Status Report | Jameson, Ian, Nick, Tyler |
 | Create a draft Gantt Chart | Jameson, Ian, Tyler, Nick |
 | Created WIKI and initial start of project documentation | Ian |
+| Created white-board sketch of site | Tyler |
+| Created base site layout | Tyler |
 
 ### Task for Next Week - Owner
 
