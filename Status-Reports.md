@@ -20,7 +20,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--:|:--:|
 | Nicholas Montalbano | 20 |  
 | Jameson Arsenault | 15 |  
-| Tyler Corwin |  |  
+| Tyler Corwin | 11 |  
 | Ian Arsenault | 15 |  
 
 
