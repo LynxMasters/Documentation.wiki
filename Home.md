@@ -6,7 +6,7 @@
 # Table Of Contents
 * [Design Overview](https://github.com/LynxMasters/Documentation/wiki#design-overview)
   - [Gantt Chart](https://github.com/LynxMasters/Documentation/wiki#gantt-chart)
-  - Use Cases
+  - [Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
   - Class Diagrams
   - Database Diagrams
   - Activity Diagrams
