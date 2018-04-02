@@ -28,6 +28,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 # Site Layout
 ![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
+![top](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.0.png)
 ![mid](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.1.png)
 ![bottom](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ve1.2.png)
 
