@@ -86,5 +86,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 ![Image](https://i.imgur.com/BSsYoin.png)
 ![Image](https://i.imgur.com/EiVYQBB.png)
 
-#Site Layout
+# Site Layout
+![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
+![top](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.0.png)
+![mid](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.1.png)
+![bottom](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ve1.2.png)
 
