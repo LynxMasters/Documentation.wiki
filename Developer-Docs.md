@@ -1,9 +1,9 @@
 # Table Of Contents
-* Gitignore
 * [MEVN Stack](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#mevn-stack)
 * [CSS Frameworks](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#css-frameworks)
 * [Icons](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#icons)
 * [Learning Tools](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#learning-tools)
+* [Gitignore Template](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#gitignore-template)
 
 # MEVN Stack
 * [MongoDB](https://www.mongodb.com/)
@@ -23,3 +23,12 @@
 3. [Learn Vue Step by Step](https://laracasts.com/series/learn-vue-2-step-by-step)
 4.  [Build Full Stack Web App with MEVN Stack Part i](https://medium.com/@anaida07/mevn-stack-application-part-1-3a27b61dcae0) `&&`[Build Full Stack Web App with MEVN Stack Part II](https://medium.com/devnetwork/mevn-stack-application-part-2-2-9ebcf8a22753)
 
+
+# Gitignore Template
+This is required for any repository you work on. As developers we should not be pushing anything to do with what IDE's we use, our operating systems, as well as any unnecessary modules such as `node_modules`.
+
+If you're creating a repository make sure you add this before you push any code. If you're working on another repository make sure you've added your respected gitignore settings before pushing any new changes.
+
+```
+add gitignore template
+```
