@@ -2,6 +2,7 @@
 * Gitignore
 * [MEVN Stack](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#mevn-stack)
 * [CSS Frameworks](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#css-frameworks)
+* [Icons](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#icons)
 * [Learning Tools](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#learning-tools)
 
 # MEVN Stack
@@ -9,6 +10,9 @@
 * [Express](https://expressjs.com/)
 * [Vue JS](https://vuejs.org/)
 * [Node JS](https://nodejs.org/en/)
+
+# Icons
+* [FontAwesome](https://fontawesome.com/)
 
 # CSS Frameworks
 * [Bulma.io](https://bulma.io/)
