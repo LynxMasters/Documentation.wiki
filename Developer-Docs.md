@@ -14,4 +14,8 @@
 * [Bulma.io](https://bulma.io/)
 
 # Learning Tools
-Update
+1. [Intro to Vue](https://vuejs.org/v2/guide/)
+2. [Vue Forum](https://forum.vuejs.org/)
+3. [Learn Vue Step by Step](https://laracasts.com/series/learn-vue-2-step-by-step)
+4.  [Build Full Stack Web App with MEVN Stack Part i](https://medium.com/@anaida07/mevn-stack-application-part-1-3a27b61dcae0) `&&`[Build Full Stack Web App with MEVN Stack Part II](https://medium.com/devnetwork/mevn-stack-application-part-2-2-9ebcf8a22753)
+
