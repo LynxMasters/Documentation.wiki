@@ -6,6 +6,7 @@
 # Table Of Contents
 * [Design Overview](https://github.com/LynxMasters/Documentation/wiki#design-overview)
   - [Gantt Chart](https://github.com/LynxMasters/Documentation/wiki#gantt-chart)
+  - [Wireframes](https://github.com/LynxMasters/Documentation/wiki#wireframes)
   - [Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
   - Class Diagrams
   - Database Diagrams
@@ -25,6 +26,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 [Link to Gantt Chart](https://app.smartsheet.com/b/publish?EQBCT=56c1305e30f84f67a831f96346066d2f)
 ![Image](https://i.imgur.com/BSsYoin.png)
 ![Image](https://i.imgur.com/EiVYQBB.png)
+
+# Wireframes
+
+TODO
 
 # Site Layout
 ![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
