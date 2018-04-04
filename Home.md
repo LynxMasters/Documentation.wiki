@@ -7,7 +7,7 @@
 * [Design Overview](https://github.com/LynxMasters/Documentation/wiki#design-overview)
   - [Gantt Chart](https://github.com/LynxMasters/Documentation/wiki#gantt-chart)
   - [Wireframes](https://github.com/LynxMasters/Documentation/wiki#wireframes)
-  - [Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
+  - [Use Cases](https://github.com/LynxMasters/Documentation/wiki#use-cases)
   - Class Diagrams
   - Database Diagrams
   - Activity Diagrams
@@ -29,7 +29,13 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 # Wireframes
 
-TODO
+TODO - Ian
+
+# Use Cases
+
+TODO - Jameson
+[Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
+
 
 # Site Layout
 ![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
