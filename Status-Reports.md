@@ -109,7 +109,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--:|:--:|
 | Refining project ideas, narrowing down scope and API’s |Ian, Nick, Jameson, Tyler |
 | Began Use Case Diagrams |Jameson |
-| Created Wireframes for main screens | Ian |
+| Began Creating Wireframes for main screens | Ian |
 | Researched Twitter, Reddit, and Twitch API's flexibility | Nick, Tyler, Jameson |
 | Researched Login Authentication/User Signup Email Verification | Ian |
 | Week 2 Status Report | Jameson, Ian, Nick, Tyler |
@@ -120,7 +120,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 | Planned Tasks for Next Week |Task Owner |
 |:--: |:--:|
-| Complete Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) |Tyler, Ian, Nick, Jameson |
+| Revisit Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) |Tyler, Ian, Nick, Jameson |
+| Revisit Prototyped Wireframes | Tyler, Ian, Nick, Jameson |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 
 
