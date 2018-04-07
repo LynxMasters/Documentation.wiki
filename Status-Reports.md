@@ -94,3 +94,71 @@ Team LynxMasters is creating a social media hub application that will provide th
 ![mid](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.1.png)
 ![bottom](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ve1.2.png)
 
+
+# Week Two
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | |  
+| Jameson Arsenault | |  
+| Tyler Corwin | |  
+| Ian Arsenault | |  
+
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Refining project ideas, narrowing down scope and API’s |Ian, Nick, Jameson, Tyler |
+| Began Use Case Diagrams |Jameson |
+| Created Wireframes for main screens | Ian |
+| Researched Twitter, Reddit, and Twitch API's flexibility | Nick, Tyler, Jameson |
+| Researched Login Authentication/User Signup Email Verification | Ian |
+| Week 2 Status Report | Jameson, Ian, Nick, Tyler |
+| Updated Wiki and documentation | Ian, Tyler, Nick, Jameson |
+
+### Task for Next Week - Owner
+
+
+| Planned Tasks for Next Week |Task Owner |
+|:--: |:--:|
+| Complete Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) |Tyler, Ian, Nick, Jameson |
+| Update Wiki | Tyler, Ian, Nick, Jameson |
+
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 61 | 3939 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+| User Email Verification | Low |
+
+
+### Overdue Tasks
+
+
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| None |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
+ 
+
+### Wireframes
+TODO ADD LINK TO WIREFRAME PAGE
