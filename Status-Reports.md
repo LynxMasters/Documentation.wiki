@@ -120,8 +120,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 | Planned Tasks for Next Week |Task Owner |
 |:--: |:--:|
-| Revisit Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) |Tyler, Ian, Nick, Jameson |
-| Revisit Prototyped Wireframes | Tyler, Ian, Nick, Jameson |
+| Revisit Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) and add any missing details. |Tyler, Ian, Nick, Jameson |
+| Revisit Prototyped Wireframes and add any missing details | Tyler, Ian, Nick, Jameson |
+| Gather more knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Flesh out the Login Authentication/User Signup Email Verification more | Ian |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 
 
@@ -153,7 +155,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 ### Issues
 | Issues |
 | :--: |
-| None |
+| Twitter and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
 
 ### Follow Up Actions/Owner
 | Follow Up Actions | Owner |
