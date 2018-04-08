@@ -164,4 +164,12 @@ Team LynxMasters is creating a social media hub application that will provide th
  
 
 ### Wireframes
-TODO ADD LINK TO WIREFRAME PAGE
+
+[Initial Wireframe Prototype](https://wireframe.cc/pro/pp/ccb453f85155870)
+
+[View Wireframe Wiki Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes)
+
+| Landing | Sign Up | Login | Logged In Landing | Profile |
+| :--: |:--: | :--: |:--: | :--: |
+| [![Image](https://i.imgur.com/PcwZWvb.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/ZKLFaMu.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/vI3DJYq.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/dPYlFhy.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/h8eVeEP.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) |
+ 
