@@ -155,7 +155,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 ### Issues
 | Issues |
 | :--: |
-| Twitter and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
 
 ### Follow Up Actions/Owner
 | Follow Up Actions | Owner |
