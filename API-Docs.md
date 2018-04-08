@@ -2,7 +2,7 @@
 * [Reddit](https://github.com/LynxMasters/Documentation/wiki/API-Docs#reddit-api)
 * [Twitter](https://github.com/LynxMasters/Documentation/wiki/API-Docs#twitter-api)
 * [Twitch](https://github.com/LynxMasters/Documentation/wiki/API-Docs#twitch-api)
-# [Github](https://github.com/LynxMasters/Documentation/wiki/API-Docs#github-api))
+# [Github](https://github.com/LynxMasters/Documentation/wiki/API-Docs#github-api)
 
 # Reddit Api
 TODO
