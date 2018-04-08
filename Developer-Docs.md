@@ -4,6 +4,7 @@
 * [Icons](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#icons)
 * [Learning Tools](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#learning-tools)
 * [Gitignore Template](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#gitignore-template)
+* [Working with MongoDB](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#working-with-mongodb)
 
 # MEVN Stack
 * [MongoDB](https://www.mongodb.com/)
@@ -32,3 +33,10 @@ If you're creating a repository make sure you add this before you push any code.
 ```
 add gitignore template
 ```
+
+# Working with MongoDB
+
+TODO 
+- Add install docs
+- Add common debug techniques
+- add commands for mongod shell
