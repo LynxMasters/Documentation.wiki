@@ -4,8 +4,9 @@
 * [Twitch](https://github.com/LynxMasters/Documentation/wiki/API-Docs#twitch-api)
 * [Github](https://github.com/LynxMasters/Documentation/wiki/API-Docs#github-api)
 
-# Reddit Api
-TODO
+## Reddit Api
+### Documentation
+https://github.com/reddit-archive/reddit/wiki/OAuth2
 
 ## Twitter Api
 ### Documentation
