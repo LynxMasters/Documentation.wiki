@@ -44,10 +44,10 @@ TODO - Jameson
 
 
 # Site Layout
-![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
-![top](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.0.png)
-![mid](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.1.png)
-![bottom](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ve1.2.png)
+![white board](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/white-board.jpg)
+![top](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.0.png)
+![mid](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.1.png)
+![bottom](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ve1.2.png)
 
 ### Contributors
 |  [![Nick Monty](https://i.imgur.com/zzcGOku.png?1)](https://github.com/nmonty9) | [![Tyler Corwin](https://avatars1.githubusercontent.com/u/22626343?s=80&v=4)](https://github.com/tylerdcorwin) | [![ianarsenault](https://avatars2.githubusercontent.com/u/12011826?s=80&v=4&s=40)](https://github.com/ianarsenault)  |  [![j-arsenault](https://avatars0.githubusercontent.com/u/11837811?s=80&v=4)](https://github.com/j-arsenault)   |
