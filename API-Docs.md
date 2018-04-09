@@ -41,8 +41,11 @@ Step 3 Authenticate tokens and receive user data
 
 * The last response from twitter will include users information
 
-# Twitch Api
-TODO Add Twitch API links/ Information etc.
+## Twitch Api
+
+### Documentation
+https://dev.twitch.tv/docs/authentication/#oauth-authorization-code-flow-user-access-tokens
+
 
 ## Github Api
 
