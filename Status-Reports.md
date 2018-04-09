@@ -114,6 +114,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Researched Login Authentication/User Signup Email Verification | Ian |
 | Week 2 Status Report | Jameson, Ian, Nick, Tyler |
 | Updated Wiki and documentation | Ian, Tyler, Nick, Jameson |
+| Researched Vue.js | Ian, Tyler, Nick, Jameson |
+| Development of webpack using nodemon/vue.js/SASS/jQuery | Tyler |
 
 ### Task for Next Week - Owner
 
@@ -126,6 +128,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Flesh out the Login Authentication/User Signup Email Verification more | Ian |
 | Start / Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
+| Development of Webpack for local development | Tyler |
 
 
 ### Budget - Planned Time/Actual Time
