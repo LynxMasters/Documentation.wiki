@@ -8,6 +8,7 @@ Below are our initial wireframes for LynxMasters Application.
 * [Login Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes#login-page) 
 * [Logged In Landing Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes#logged-in-landing-page) 
 * [Profile Settings Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes#profile-settings-page) 
+* [Friends Profile Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes#friends-profile-page) 
 
 # Landing Page
 ![Image](https://i.imgur.com/PcwZWvb.png)
@@ -25,4 +26,4 @@ Below are our initial wireframes for LynxMasters Application.
 ![Image](https://i.imgur.com/h8eVeEP.png)
 
 # Friends Profile Page
-![Image](https://wireframe.cc/pro/pp/ccb453f85155870)
+![Image](https://i.imgur.com/AhmPRuY.png)
