@@ -3,6 +3,7 @@ Welcome to the Use Cases Wiki Page!
 Below are our initial Use Cases for LynxMasters Application.
 
 # Table Of Contents
+* [High Level System Diagram](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#high-level-syste-diagram)
 * [Landing Page](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#landing-page) 
 * [Sign Up Page](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#sign-up-page) 
 * [Login Page](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#login-page) 
@@ -10,6 +11,9 @@ Below are our initial Use Cases for LynxMasters Application.
 * [Forgot Password Page](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#forgot-password) 
 * [Profile Page](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#profile-settings-page)
 * [API Authentication](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#api-authentication)
+
+# High Level System Diagram
+![Image](https://i.imgur.com/iB2HtZ1.png)
 
 # Landing Page
 ![Image](https://i.imgur.com/P5g8lvA.png)
