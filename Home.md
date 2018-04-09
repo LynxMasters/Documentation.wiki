@@ -41,10 +41,17 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 [Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
 
-| Landing | Sign Up |API Authentication | Login | Profile |
-| :--: |:--: | :--: |:--: | :--: |
-| [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/LandingPage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserSignUp.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/APIauthentication.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Login.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserHomePage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Casess) |
+| Landing | Sign Up |API Authentication | Login |
+| :--: |:--: | :--: |:--: | 
+| [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/LandingPage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserSignUp.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/APIauthentication.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Login.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
 
+| Profile | Edit Profile | Forgot Password | Logout |
+| :--: | :--: | :--: | :--: |
+| [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserHomePage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Casess) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/EditProfile.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Casess) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/ForgotPassword.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Casess) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Logout.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Casess) |
+ 
+
+
+ 
 # Site Layout
 ![white board](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/white-board.jpg)
 ![top](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.0.png)
