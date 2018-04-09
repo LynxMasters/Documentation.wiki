@@ -5,6 +5,7 @@
 * [Learning Tools](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#learning-tools)
 * [Gitignore Template](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#gitignore-template)
 * [Working with MongoDB](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#working-with-mongodb)
+* [Deploying Vue Applications](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#deploying)
 
 # MEVN Stack
 * [MongoDB](https://www.mongodb.com/)
@@ -35,6 +36,13 @@ add gitignore template
 ```
 
 # Working with MongoDB
+
+# Deploying
+Here are a list of possible useful articles on how to deploy Vue applications to AWS, Digital Ocean.
+* [How to deploy Vue app? - Stack Overflow](https://stackoverflow.com/questions/42936588/how-to-deploy-vue-app)
+* [Deploy Vue App to AWS S3](https://medium.com/@igor_kosta/deploy-vue-app-to-aws-s3-1256ce03a7a2)
+* [Host a Vue.js website on Amazon S3](https://medium.com/@connorleech/host-a-vue-js-website-on-amazon-s3-for-the-best-hosting-solution-ever-%EF%B8%8F-eee2a28b2506)
+* Add more.....
 
 TODO 
 - Add install docs
