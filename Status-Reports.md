@@ -89,10 +89,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 ![Image](https://i.imgur.com/EiVYQBB.png)
 
 # Site Layout
-![white board](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/white-board.jpg)
-![top](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.0.png)
-![mid](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ver1.1.png)
-![bottom](https://github.com/LynxMasters/Documentation/blob/master/week_one/images/ve1.2.png)
+![white board](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/white-board.jpg)
+![top](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.0.png)
+![mid](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.1.png)
+![bottom](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ve1.2.png)
 
 
 # Week Two
@@ -100,7 +100,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--:|:--:|
 | Nicholas Montalbano | |  
 | Jameson Arsenault | 15 |  
-| Tyler Corwin | |  
+| Tyler Corwin | 9 |  
 | Ian Arsenault | 17 |  
 
 
