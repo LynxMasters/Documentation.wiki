@@ -23,3 +23,6 @@ Below are our initial wireframes for LynxMasters Application.
 
 # Profile Settings Page
 ![Image](https://i.imgur.com/h8eVeEP.png)
+
+# Friends Profile Page
+![Image](https://wireframe.cc/pro/pp/ccb453f85155870)
