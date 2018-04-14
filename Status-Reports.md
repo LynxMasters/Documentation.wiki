@@ -177,3 +177,71 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--: |:--: | :--: |:--: | :--: |
 | [![Image](https://i.imgur.com/PcwZWvb.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/ZKLFaMu.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/vI3DJYq.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/dPYlFhy.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/h8eVeEP.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) |
  
+# Week Three
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano |  |  
+| Jameson Arsenault | 10 |  
+| Tyler Corwin |  |  
+| Ian Arsenault |  |  
+
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Revisit Use Cases (Research proper drawing of all diagrams. All symbols and illustrations should adhere to standard UML notation.) and add any missing details. |Tyler, Ian, Nick, Jameson |
+| Revisit Prototyped Wireframes and add any missing details | Tyler, Ian, Nick, Jameson |
+| Gather more knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Flesh out the Login Authentication/User Signup Email Verification more | Ian |
+| Start / Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Update Wiki | Tyler, Ian, Nick, Jameson |
+| Development of Webpack for local development | Tyler |
+
+### Task for Next Week - Owner
+
+
+| Planned Tasks for Next Week |Task Owner |
+|:--: |:--:|
+| Begin Database Design. ERD should have table names, fields, and their attributes. Establish the correct relationships between tables. Normalization is required |Tyler, Ian, Nick, Jameson |
+| Revisit Prototyped Wireframes and add any missing details | Tyler, Ian, Nick, Jameson |
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Update Wiki | Tyler, Ian, Nick, Jameson |
+| Update the Gannt Chart | Jameson |
+| Prepare for the midterm | Jameson, Ian, Nick, Tyler |
+
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 118 | 3882 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+| User Email Verification | Low |
+
+
+### Overdue Tasks
+
+
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
