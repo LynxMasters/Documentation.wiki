@@ -203,7 +203,6 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Planned Tasks for Next Week |Task Owner |
 |:--: |:--:|
 | Begin Database Design. ERD should have table names, fields, and their attributes. Establish the correct relationships between tables. Normalization is required |Tyler, Ian, Nick, Jameson |
-| Revisit Prototyped Wireframes and add any missing details | Tyler, Ian, Nick, Jameson |
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
