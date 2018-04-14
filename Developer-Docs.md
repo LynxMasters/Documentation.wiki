@@ -4,6 +4,7 @@
 * [Icons](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#icons)
 * [Learning Tools](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#learning-tools)
 * [Gitignore Template](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#gitignore-template)
+* [MongoDB Compass](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#mongodb-compass)
 * [Working with MongoDB](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#working-with-mongodb)
 * [Deploying Vue Applications](https://github.com/LynxMasters/Documentation/wiki/Developer-Docs#deploying)
 
@@ -34,6 +35,16 @@ If you're creating a repository make sure you add this before you push any code.
 ```
 add gitignore template
 ```
+# MongoDB Compass
+[Compass](https://www.mongodb.com/products/compass) is a GUI for MongoDB that allows you to:
+* View, add, and delete databases and collections
+* Monitor performance in real time and identify slow queries
+* View and interact with documents with full CRUD functionality
+* Build and run ad hoc queries
+* Visually explore the structure of data in your database
+* View and optimize query performance with visual explain plans
+* Manage indexes: view stats, create, and delete
+* Create and modify data validation rules
 
 # Working with MongoDB
 
