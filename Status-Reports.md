@@ -208,7 +208,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Update the Gannt Chart | Jameson |
 | Prepare for the midterm | Jameson, Ian, Nick, Tyler |
-
+| Research how to store/upload/retrieve images using mongodb node | Ian, Tyler, Jameson, Nick |
 
 ### Budget - Planned Time/Actual Time
 
