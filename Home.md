@@ -4,6 +4,7 @@
 **LynxMasters** is a group of software developers with interest in building modern web applications that allow users to interact and share in more centralized way.
 
 # Table Of Contents
+* [Project Proposal](https://github.com/LynxMasters/Documentation/wiki/Project-Proposal)
 * [Design Overview](https://github.com/LynxMasters/Documentation/wiki#design-overview)
   - [Gantt Chart](https://github.com/LynxMasters/Documentation/wiki#gantt-chart)
   - [Wireframes](https://github.com/LynxMasters/Documentation/wiki#wireframes)
