@@ -1,0 +1,49 @@
+
+# Team LynxMasters
+**_LynxMasters.com_**
+## Project Proposal
+**Members:** Ian Arsenault, Jameson Arsenault, Tyler Corwin, Nick Montalbano
+
+### **What it is the business problem?**
+The business problem we are aiming to solve is the saturation of social media outlets. Our application will be a social media hub for all things. We will reduce the amount of different social media platforms you need to access down to one.  
+
+
+### **Why are we making it?**
+We are making this application because we are passionate about building an environment to share what’s important in one’s life. LynxMasters will provide the ability to aggregate multiple social media platforms to one place. Allowing users to interact, like, comment, add friends, and post to the users selected social media accounts. 
+
+### **Who is it for?**
+This application will be for all social media users. Our target audience are avid social media users, as well as businesses that want a social media presence with easy posting.
+
+
+### **High Level User Requirements:**
+Users would like to be able to:
+Customize their feed to specific social media accounts.
+View other users feeds and online activity.
+Be able to add people to a friends group / follow others.
+Post to their social media sites from one place.
+
+
+### **Technology Stack:**
+Node JS, Mongodb, CSS/SASS, Javascript (Possibly Vue JS) Android, IOS. 
+
+### **Code Management:** 
+Using Github to document and manage all code.  
+
+### **Version Control:**
+Git
+Github
+
+### **Development Process:**
+Agile - 2 Week Sprints
+Kanban Board 
+
+### **High Level Database Architecture:**
+NoSQL Database 
+- Dynamic Schema
+- Flexible data model JSON-like documents
+- JSON provides immediate read + write capabilities
+
+Web-based Application => Web Server (Node) => Mongo Database
+
+### **Data Visualization:**
+Google Analytics & MongoDB Compass 
