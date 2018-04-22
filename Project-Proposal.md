@@ -24,18 +24,19 @@ Post to their social media sites from one place.
 
 
 ### **Technology Stack:**
-MEVN - MongoDB, Express, VueJS, NodeJS, Sass, Bulma
+- MEVN - MongoDB, Express, VueJS, NodeJS
+- CSS/SASS + Bulma Framework
 
 ### **Code Management:** 
 Using Github to document and manage all code.  
 
 ### **Version Control:**
-Git
-Github
+- Git
+- Github
 
 ### **Development Process:**
-Agile - 1 Week Sprints
-Kanban Board 
+- Agile - 1 Week Sprints
+- Kanban Board 
 
 ### **High Level Database Architecture:**
 NoSQL Database 
