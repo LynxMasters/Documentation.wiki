@@ -34,7 +34,7 @@ Git
 Github
 
 ### **Development Process:**
-Agile - 2 Week Sprints
+Agile - 1 Week Sprints
 Kanban Board 
 
 ### **High Level Database Architecture:**
