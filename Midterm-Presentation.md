@@ -1,8 +1,8 @@
 # Table Of Contents
-* [Project Proposal]()
-* [Use Case Diagrams]()
-* [Wireframes]()
-* [Database Diagram]()
+* [Project Proposal](https://github.com/LynxMasters/Documentation/wiki/Midterm-Presentation#project-proposal)
+* [Use Case Diagrams](https://github.com/LynxMasters/Documentation/wiki/Midterm-Presentation#use-cases)
+* [Wireframes](https://github.com/LynxMasters/Documentation/wiki/Midterm-Presentation#wireframes)
+* [Database Diagram](https://github.com/LynxMasters/Documentation/wiki/Midterm-Presentation#database-diagram)
 
 # Team LynxMasters
 **_LynxMasters.com_**
