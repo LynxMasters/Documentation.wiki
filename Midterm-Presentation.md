@@ -73,7 +73,7 @@ Google Analytics & MongoDB Compass
 | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserHomePage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/EditProfile.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/ForgotPassword.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Logout.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
 
 ## Wireframes
-[Wireframe Prototype](https://wireframe.cc/pro/pp/ccb453f85155870)
+[Wireframe Prototype (UPDATED 04/22/18)](https://wireframe.cc/pro/pp/ccb453f85155870)
 
 [View Wireframe Wiki Page](https://github.com/LynxMasters/Documentation/wiki/Wireframes)
 
