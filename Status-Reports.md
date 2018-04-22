@@ -250,7 +250,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 12 |  
-| Jameson Arsenault |  |  
+| Jameson Arsenault | 10 |  
 | Tyler Corwin |  |  
 | Ian Arsenault | 10 |  
 
@@ -276,6 +276,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
+| Begin Activity Diagrams | Ian, Nick, Jameson Tyler |
+| Iterate (go back) to all your project’s components and integrate ideas gained during the presentation. | Jameson, Nick, Ian, Tyler |
 
 
 ### Budget - Planned Time/Actual Time
