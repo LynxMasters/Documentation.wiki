@@ -24,7 +24,7 @@ Post to their social media sites from one place.
 
 
 ### **Technology Stack:**
-Node JS, Mongodb, CSS/SASS, Javascript (Possibly Vue JS) Android, IOS. 
+MEVN - MongoDB, Express, VueJS, NodeJS, Sass, Bulma
 
 ### **Code Management:** 
 Using Github to document and manage all code.  
