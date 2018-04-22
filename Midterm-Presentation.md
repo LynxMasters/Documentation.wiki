@@ -60,6 +60,18 @@ Google Analytics & MongoDB Compass
 
 ## Use Cases
 
+| High Level Overview |
+| :--:|
+| ![Image](https://i.imgur.com/iB2HtZ1.png) |
+
+| Landing | Sign Up |API Authentication | Login |
+| :--: |:--: | :--: |:--: | 
+| [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/LandingPage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserSignUp.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/APIauthentication.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Login.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
+
+| Profile | Edit Profile | Forgot Password | Logout |
+| :--: | :--: | :--: | :--: |
+| [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserHomePage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/EditProfile.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/ForgotPassword.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Logout.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
+
 ## Wireframes
 
 ## Database Diagram
