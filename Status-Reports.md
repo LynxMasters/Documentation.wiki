@@ -262,7 +262,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Discuss and work on Database Diagram |Tyler, Ian, Nick, Jameson |
 | Revise Prototyped Wireframes | Tyler, Ian, Nick, Jameson |
 | Gather more knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
-| Tested Login using Bcrypt | Ian |
+| Tested Signup password hashing using Bcrypt | Ian |
 | Create Prototype for Presentation Use Case - Wireframe | Ian |
 | Start / Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
