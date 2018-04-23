@@ -285,7 +285,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 | Planned Time | Actual Time | Remaining Hours in Budget |
 |:--: |:--:| :--:|  
-| 4000 | 118 | 3882 | 
+| 4000 | 161 | 3839| 
 
 ### Project Risks
 
