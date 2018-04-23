@@ -56,18 +56,23 @@ Google Analytics & MongoDB Compass
 
 ### **Project Evolution:**
 - Initial Concept: 
-    - Personalized timeline homepages utilizing API connections to Facebook, Twitter, Instagram, Twitch, and Reddit.  
+    - Personalized feeds utilizing API connections to Facebook, Twitter, Instagram, Twitch, and Reddit.  
+    - User interaction
+    - Posting 
 
 - Stage 1: Research
-    - Facebook API   -> Severely limited access due to recent events.
-    - Instagram API  -> Changed policies to restrict access (effective April 4th 2018)
+    - Facebook API   -> Severely limited access due to recent events
+    - Instagram API  -> Limited access due to changed policies to restrict access (effective April 4th 2018)
     - Twitter API    -> Full access to tweets
     - Twitch API     -> Full access to streams / video content
     - Reddit         -> Full access to channels / user feeds
 
 - Conclusion: Refocus concept 
+
 - Revised Concept: 
-    - Personalized timeline homepages utilizing API connections to Twitch, Twitter, and Reddit
+    - Personalized feeds utilizing API connections to Twitch, Twitter, and Reddit
+    - User interaction
+    - Posting
 
 - Stage 2: Design
     - Use Case diagrams
