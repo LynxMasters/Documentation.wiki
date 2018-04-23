@@ -55,7 +55,8 @@ Web-based Application => Web Server (Node) => Mongo Database
 Google Analytics & MongoDB Compass 
 
 ### **Project Evolution:**
-- Initial Concept: Personalized timeline homepages utilizing API connections to Facebook, Twitter, Instagram, Twitch, and Reddit.  
+- Initial Concept: 
+`Personalized timeline homepages utilizing API connections to Facebook, Twitter, Instagram, Twitch, and Reddit.  `
 
 - Stage 1: Research
     - Facebook API   -> Severely limited access due to recent events.
