@@ -11,7 +11,7 @@
   - [Use Cases](https://github.com/LynxMasters/Documentation/wiki#use-cases)
   - Class Diagrams
   - Database Diagrams
-  - Activity Diagrams
+  - [Activity Diagrams](https://github.com/LynxMasters/Documentation/wiki/Activity-Diagrams)
   - Sequence Diagrams
   - Prototype
 * [API Documentation](https://github.com/LynxMasters/Documentation/wiki/API-Docs)
