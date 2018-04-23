@@ -108,4 +108,5 @@ Google Analytics & MongoDB Compass
 | [![Image](https://i.imgur.com/G6DEkQT.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/gc6j5JM.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) | [![Image](https://i.imgur.com/ydaLSnG.png)](https://github.com/LynxMasters/Documentation/wiki/Wireframes) |
 
 ## Database Diagram
-![Imgage](https://i.imgur.com/ejcy6Xp.png)
+![Imgage](https://i.imgur.com/4JouZtf.png)
+https://i.imgur.com/4JouZtf.png
