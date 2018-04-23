@@ -84,7 +84,7 @@ Google Analytics & MongoDB Compass
 
 | High Level Overview |
 | :--:|
-| ![Image](https://i.imgur.com/iB2HtZ1.png) |
+| ![Image](https://i.imgur.com/Oql5Zff.png) |
 
 | Landing | Sign Up |API Authentication | Login |
 | :--: |:--: | :--: |:--: | 
