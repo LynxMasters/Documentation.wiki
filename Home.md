@@ -42,6 +42,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 [Use Cases](https://github.com/LynxMasters/Documentation/wiki/Use-Cases)
 
+| High Level Overview |
+| :--:|
+| ![Image](https://i.imgur.com/uorlvz0.png) |
+
 | Landing | Sign Up |API Authentication | Login |
 | :--: |:--: | :--: |:--: | 
 | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/LandingPage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserSignUp.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/APIauthentication.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Login.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
