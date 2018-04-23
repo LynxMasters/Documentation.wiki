@@ -51,9 +51,6 @@ NoSQL Database
 
 Web-based Application => Web Server (Node) => Mongo Database
 
-### Hosting
-- Digital Ocean
-
 ### **Data Visualization:**
 Google Analytics & MongoDB Compass 
 
