@@ -13,7 +13,7 @@ Below are our initial Use Cases for LynxMasters Application.
 * [API Authentication](https://github.com/LynxMasters/Documentation/wiki/Use-Cases#api-authentication)
 
 # High Level System Diagram
-![Image](https://i.imgur.com/iB2HtZ1.png)
+![Image](https://i.imgur.com/uorlvz0.png)
 
 # Landing Page
 ![Image](https://i.imgur.com/P5g8lvA.png)
