@@ -66,7 +66,8 @@ Google Analytics & MongoDB Compass
     - Reddit         -> Full access to channels / user feeds
 
 - Conclusion: Refocus concept 
-   - Revised Concept: Personalized timeline homepages utilizing API connections to Twitch, Twitter, and Reddit
+- Revised Concept: 
+    -Personalized timeline homepages utilizing API connections to Twitch, Twitter, and Reddit
 
 - Stage 2: Design
     - Use Case diagrams
