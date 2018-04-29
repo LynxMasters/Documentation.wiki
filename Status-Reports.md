@@ -370,6 +370,11 @@ Team LynxMasters is creating a social media hub application that will provide th
 | User Email Verification | Low |
 
 
+### Activity Diagram
+
+![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design.jpg)
+![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design1.jpg)
+
 ### Overdue Tasks
 
 
