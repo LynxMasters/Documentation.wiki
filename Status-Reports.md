@@ -335,6 +335,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Create Activity Diagram | Tyler |
+| Research/Trials integrating Webpack into Vue.js | Tyler |
 
 
 ### Task for Next Week - Owner
