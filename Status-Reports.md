@@ -321,7 +321,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 4 |  
-| Jameson Arsenault | |  
+| Jameson Arsenault | 9 |  
 | Tyler Corwin | 12 |  
 | Ian Arsenault | 13 |  
 
@@ -356,7 +356,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 | Planned Time | Actual Time | Remaining Hours in Budget |
 |:--: |:--:| :--:|  
-| 4000 | 161 | 3839| 
+| 4000 | 199 | 3801| 
 
 ### Project Risks
 
