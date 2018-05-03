@@ -391,3 +391,79 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Follow Up Actions | Owner |
 | :--: |:--: |
 | None | N/A |
+
+
+# Week Six
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano |  |  
+| Jameson Arsenault |  |  
+| Tyler Corwin |  |  
+| Ian Arsenault |  |  
+
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Researched and began testing Continuous Integration Build tools for applications - Travis CI | Ian |
+| Created a test server on Digital Ocean and researched hosting Node Apps | Ian |
+| Gather more knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Update Wiki | Tyler, Ian, Nick, Jameson |
+| Create Activity Diagram | Tyler |
+| Research/Trials integrating Webpack into Vue.js | Tyler |
+| Continue research of MongoDB/mongoose for local testing | Tyler, Ian, Nick, Jameson |
+
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week |Task Owner |
+|:--: |:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Update Wiki | Tyler, Ian, Nick, Jameson |
+| Begin Class Diagrams | Ian, Nick, Jameson Tyler |
+| Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
+| Continue Researching Build/Test tools | Ian |
+| Continue Testing Login/Email Verification | Ian |
+
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 199 | 3801| 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+| User Email Verification | Low |
+
+
+### Activity Diagram
+
+![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design.jpg)
+![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design1.jpg)
+
+### Overdue Tasks
+
+
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
