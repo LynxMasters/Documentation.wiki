@@ -445,11 +445,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | API rate limits | Low |
 | User Email Verification | Low |
 
-
-### Activity Diagram
-
-![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design.jpg)
-![](https://github.com/LynxMasters/Documentation/blob/master/Activity_Design1.jpg)
+### Class Diagrams
+TODO
 
 ### Overdue Tasks
 
