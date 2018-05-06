@@ -423,6 +423,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Begin Sequence Diagrams | Ian, Nick, Jameson Tyler |
+| Make any necessary changes to the Class Diagrams | Nick, Ian, Tyler, Jameson |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
 | Continue fixing/adding to the GANTT chart | Jameson |
 | Start a basic Power Point for the Final | Jameson, Nick, Tyler, Ian |
