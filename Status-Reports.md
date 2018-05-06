@@ -405,14 +405,14 @@ Team LynxMasters is creating a social media hub application that will provide th
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
-| Researched and began testing Continuous Integration Build tools for applications - Travis CI | Ian |
-| Created a test server on Digital Ocean and researched hosting Node Apps | Ian |
-| Gather more knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
-| Create Activity Diagram | Tyler |
-| Research/Trials integrating Webpack into Vue.js | Tyler |
-| Continue research of MongoDB/mongoose for local testing | Tyler, Ian, Nick, Jameson |
+| Added to the GANTT chart | Jameson |
+| Begin Class Diagrams | Ian, Nick, Jameson Tyler |
+| Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
+| Continue Researching Build/Test tools | Ian |
+| Continue Testing Login/Email Verification | Ian |
 
 
 ### Task for Next Week - Owner
@@ -422,10 +422,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
-| Begin Class Diagrams | Ian, Nick, Jameson Tyler |
+| Begin Sequence Diagrams | Ian, Nick, Jameson Tyler |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
-| Continue Researching Build/Test tools | Ian |
-| Continue Testing Login/Email Verification | Ian |
+| Continue fixing/adding to the GANTT chart | Jameson |
+| Start a basic Power Point for the Final | Jameson, Nick, Tyler, Ian |
 
 
 ### Budget - Planned Time/Actual Time
