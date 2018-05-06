@@ -411,7 +411,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Added to the GANTT chart | Jameson |
 | Begin Class Diagrams | Ian, Nick, Jameson Tyler |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
-| Continue Researching Build/Test tools | Ian |
+| Created a few Ubuntu 16.04.4 x64 servers for team to test adding SSL/TSL certs and deploy test Vue Node application | Ian |
 | Continue Testing Login/Email Verification | Ian |
 
 
