@@ -10,7 +10,7 @@
   - [Wireframes](https://github.com/LynxMasters/Documentation/wiki#wireframes)
   - [Use Cases](https://github.com/LynxMasters/Documentation/wiki#use-cases)
   - [Class Diagrams](https://github.com/LynxMasters/Documentation/wiki#class-diagrams)
-  - Database Diagrams
+  - [Database Diagrams](https://github.com/LynxMasters/Documentation/wiki#database-diagram)
   - [Activity Diagrams](https://github.com/LynxMasters/Documentation/wiki/Activity-Diagrams)
   - [Sequence Diagrams](https://github.com/LynxMasters/Documentation/wiki#sequence-diagrams)
   - Prototype
@@ -54,6 +54,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--: | :--: | :--: | :--: |
 | [![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/UserHomePage.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/EditProfile.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/ForgotPassword.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |[![Image](https://github.com/LynxMasters/Documentation/blob/master/Week2/UseCases/Logout.png)](https://github.com/LynxMasters/Documentation/wiki/Use-Cases) |
  
+# Database Diagram
+![Image](https://i.imgur.com/bgKz5wC.png)
+
 # Class Diagrams
 ![Image](https://i.imgur.com/3CuIzph.png)
 
