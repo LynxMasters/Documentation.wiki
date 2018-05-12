@@ -495,7 +495,7 @@ ADD HERE.....
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Make any necessary changes to the Sequence Diagrams | Nick, Ian, Tyler, Jameson |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
-| Continue fixing/adding to the GANTT chart | Jameson |
+| Continue fixing/adding to the GANTT chart | Jameson, Ian, Nick, Tyler |
 | Work on Power Point for the Final | Jameson, Nick, Tyler, Ian |
 
 
@@ -517,7 +517,12 @@ ADD HERE.....
 | User Email Verification | Low |
 
 ### Sequence Diagrams
-ADD HERE.....
+**Sign Up **
+![Image](https://i.imgur.com/LggFnGb.png)
+**Manage Account**
+![Image](https://i.imgur.com/Ebs2RCB.png)
+**Homepage**
+![Image](https://i.imgur.com/tLx2fvo.png)
 
 ### Overdue Tasks
 
