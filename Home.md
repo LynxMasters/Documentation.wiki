@@ -12,7 +12,7 @@
   - [Class Diagrams](https://github.com/LynxMasters/Documentation/wiki#class-diagrams)
   - Database Diagrams
   - [Activity Diagrams](https://github.com/LynxMasters/Documentation/wiki/Activity-Diagrams)
-  - Sequence Diagrams
+  - [Sequence Diagrams](https://github.com/LynxMasters/Documentation/wiki#sequence-diagrams)
   - Prototype
 * [API Documentation](https://github.com/LynxMasters/Documentation/wiki/API-Docs)
 * [Git & Github](https://github.com/LynxMasters/Documentation/wiki/Git-&-Github)
@@ -56,6 +56,14 @@ Team LynxMasters is creating a social media hub application that will provide th
  
 # Class Diagrams
 ![Image](https://i.imgur.com/3CuIzph.png)
+
+# Sequence Diagrams
+### Sign Up 
+![Image](https://i.imgur.com/LggFnGb.png)
+### Manage Account
+![Image](https://i.imgur.com/Ebs2RCB.png)
+### Homepage
+![Image](https://i.imgur.com/tLx2fvo.png)
 
  
 # Site Layout
