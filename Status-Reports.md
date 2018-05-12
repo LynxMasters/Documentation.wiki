@@ -517,7 +517,7 @@ ADD HERE.....
 | User Email Verification | Low |
 
 ### Sequence Diagrams
-**Sign Up **
+**Sign Up**
 ![Image](https://i.imgur.com/LggFnGb.png)
 **Manage Account**
 ![Image](https://i.imgur.com/Ebs2RCB.png)
