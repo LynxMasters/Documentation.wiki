@@ -411,7 +411,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Added to the GANTT chart | Jameson |
 | Begin Class Diagrams | Ian, Nick, Jameson Tyler |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
-| Created a few Ubuntu 16.04.4 x64 servers for team to test adding SSL/TSL certs and deploy test Vue Node application | Ian 
+| Created a few Ubuntu 16.04.4 x64 servers for team to test adding SSL/TLS certs and deploy test Vue Node application | Ian 
 | Continue Testing Login/Email Verification | Ian |
 
 
@@ -473,7 +473,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Nicholas Montalbano | |  
 | Jameson Arsenault | |  
 | Tyler Corwin | |  
-| Ian Arsenault | |  
+| Ian Arsenault | 15 |  
 
 
 ### Tasks Accomplished this past week - Owner
@@ -484,6 +484,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Added to the GANTT chart | Jameson |
 | Completed Sequence Diagrams | Ian, Jameson, Tyler |
+| Successfully deployed a [simple](https://ianarsenault.io/) VueJS project on Digital Ocean with SSL/TLS certificates | Ian |
 
 
 ### Task for Next Week - Owner
