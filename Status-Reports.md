@@ -447,7 +447,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | User Email Verification | Low |
 
 ### Class Diagrams
-ADD HERE.....
+![Image](https://i.imgur.com/3CuIzph.png)
 
 ### Overdue Tasks
 
