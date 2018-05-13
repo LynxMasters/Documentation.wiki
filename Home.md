@@ -13,7 +13,6 @@
   - [Database Diagrams](https://github.com/LynxMasters/Documentation/wiki#database-diagram)
   - [Activity Diagrams](https://github.com/LynxMasters/Documentation/wiki/Activity-Diagrams)
   - [Sequence Diagrams](https://github.com/LynxMasters/Documentation/wiki#sequence-diagrams)
-  - Prototype
 * [API Documentation](https://github.com/LynxMasters/Documentation/wiki/API-Docs)
 * [Git & Github](https://github.com/LynxMasters/Documentation/wiki/Git-&-Github)
 * [Status Reports](https://github.com/LynxMasters/Documentation/wiki/Status-Reports)
