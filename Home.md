@@ -62,6 +62,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 # Sequence Diagrams
 ### Sign Up 
 ![Image](https://i.imgur.com/LggFnGb.png)
+### Login
+![Image](https://i.imgur.com/0hoGosE.jpg)
 ### Manage Account
 ![Image](https://i.imgur.com/Ebs2RCB.png)
 ### Homepage
