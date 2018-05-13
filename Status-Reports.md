@@ -498,6 +498,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
 | Continue fixing/adding to the GANTT chart | Jameson, Ian, Nick, Tyler |
 | Work on Power Point for the Final | Jameson, Nick, Tyler, Ian |
+| Continue working on login/email verification functionality | Ian |
 
 
 ### Budget - Planned Time/Actual Time
