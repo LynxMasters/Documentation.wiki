@@ -471,7 +471,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | |  
-| Jameson Arsenault | |  
+| Jameson Arsenault | 12 |  
 | Tyler Corwin | |  
 | Ian Arsenault | 15 |  
 
@@ -483,6 +483,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Update Wiki | Tyler, Ian, Nick, Jameson |
 | Added to the GANTT chart | Jameson |
+| Started work on the Final Powerpoint | Jameson |
 | Completed Sequence Diagrams | Ian, Jameson, Tyler |
 | Successfully deployed a [simple](https://ianarsenault.io/) VueJS project on Digital Ocean with SSL/TLS certificates | Ian |
 
