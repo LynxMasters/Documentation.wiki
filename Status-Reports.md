@@ -545,3 +545,65 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Follow Up Actions | Owner |
 | :--: |:--: |
 | None | N/A |
+
+
+# Week Eight
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | 10 |  
+| Jameson Arsenault | 12 |  
+| Tyler Corwin | 10 |  
+| Ian Arsenault | 10 |  
+
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Completed GANTT chart | Jameson |
+| Started work on the Final Powerpoint | Jameson |
+| Updated Wiki | Ian |
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week |Task Owner |
+|:--: |:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
+| Continue working on login/email verification functionality | Ian |
+| Prepare for final presentation | Tyler, Jameson, Nick, Ian |
+
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 246 | 3754 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+| User Email Verification | Low |
+
+### Overdue Tasks
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
