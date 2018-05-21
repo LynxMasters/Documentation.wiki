@@ -10,7 +10,7 @@ Below are weekly status reports including project timelines, status updates on p
 * [Week Six](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-six)
 * [Week Seven](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-seven)
 * [Week Eight](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-eight)
-* [Week Nine](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-none)
+* [Week Nine](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-nine)
 
 # Project Summary
 Team LynxMasters is creating a social media hub application that will provide the ability to aggregate multiple social media platforms to one place. Allowing users to interact, like, comment, add friends, link accounts, and post to the users selected social media accounts. 
@@ -547,7 +547,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | None | N/A |
 
 
-# Week Nine
+# Week Eight
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 10 |  
@@ -555,14 +555,13 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Tyler Corwin | 10 |  
 | Ian Arsenault | 10 |  
 
-
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Complete Final Powerpoint | Jameson, Nick, Tyler, Ian |
-| Practice Presenting | Jameson, Nick, Tyler, Ian |
+| Completed GANTT chart | Jameson |
+| Started work on the Final Powerpoint | Jameson |
 | Updated Wiki | Ian |
 
 ### Task for Next Week - Owner
@@ -573,9 +572,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
 | Continue working on login/email verification functionality | Ian |
-| Present final presentation | Tyler, Jameson, Nick, Ian |
-| Begin discussing project timeline and development | Ian, Jameson, Tyler, Nick |
-
+| Prepare for final presentation | Tyler, Jameson, Nick, Ian |
 
 ### Budget - Planned Time/Actual Time
 
@@ -609,7 +606,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--: |:--: |
 | None | N/A |
 
-# Week Eight
+# Week Nine
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 10 |  
@@ -617,14 +614,13 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Tyler Corwin | 10 |  
 | Ian Arsenault | 10 |  
 
-
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Completed GANTT chart | Jameson |
-| Started work on the Final Powerpoint | Jameson |
+| Complete Final Powerpoint | Jameson, Nick, Tyler, Ian |
+| Practice Presenting | Jameson, Nick, Tyler, Ian |
 | Updated Wiki | Ian |
 
 ### Task for Next Week - Owner
@@ -635,8 +631,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Continue Researching Digital Ocean Hosting | Jameson, Nick, Ian, Tyler |
 | Continue working on login/email verification functionality | Ian |
-| Prepare for final presentation | Tyler, Jameson, Nick, Ian |
-
+| Present final presentation | Tyler, Jameson, Nick, Ian |
+| Begin discussing project timeline and development | Ian, Jameson, Tyler, Nick |
 
 ### Budget - Planned Time/Actual Time
 
