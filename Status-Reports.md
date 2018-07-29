@@ -739,31 +739,26 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Nicholas Montalbano |  |  
 | Jameson Arsenault |  |  
 | Tyler Corwin |  |  
-| Ian Arsenault |  |  
+| Ian Arsenault | 18 |  
 
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Create landing page FAB button | Jameson |
-| Various Landing page sections / functionality | Jameson |
-| Email verification with Sendgrid | Ian |
-| Fonts | Tyler |
-| Landing Page creation | Ian |
+| Completed Signup Stepper + Signup functionality | Ian|
+| Added profile image upload functionality | Ian|
 
 ### Task for Next Week - Owner
 
 | Planned Tasks for Next Week |Task Owner |
 |:--: |:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
-| Continue work on the backend | Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Implement font selection | Tyler |
-| Create main page for users | Tyler |
-| Continue working on login/email verification functionality | Ian |
 | Present final presentation | Tyler, Jameson, Nick, Ian |
-| Begin discussing project timeline and development | Ian, Jameson, Tyler, Nick |
+| Finalize Personal Information input fields on signup | Ian |
+| Work on linking APIs through LynxMasters API | Ian |
+| Create user session upon login | Ian |
 
 ### Budget - Planned Time/Actual Time
 
