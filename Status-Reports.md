@@ -778,6 +778,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 | API Security | Low |
 | API rate limits | Low |
 | User Email Verification | Low |
+| General Overview: Twitter's API now charges for upgraded usage, (the free plan only allows users to grab data that's 7 days old).  We will be drafting an email to see if we can gain access to a higher level on a "Student Pass".  The API endpoints for all services are starting to change, so we need to make sure that we're staying up to date on all of the proposed and current changes that have been implemented to ensure data population.  We have been working on different aspects of the project using different repo's on github to develop each section cleanly.  However we need to start combining the repo's onto one main one to make sure that all of the different aspects connect correctly so there will be some risk involved with time spent vs usability.  
+
+
 
 ### Overdue Tasks
 | Overdue Tasks |
