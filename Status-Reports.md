@@ -697,8 +697,6 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Implement font selection | Tyler |
 | Create main page for users | Tyler |
 | Continue working on login/email verification functionality | Ian |
-| Present final presentation | Tyler, Jameson, Nick, Ian |
-| Begin discussing project timeline and development | Ian, Jameson, Tyler, Nick |
 
 ### Budget - Planned Time/Actual Time
 
@@ -757,7 +755,6 @@ Team LynxMasters is creating a social media hub application that will provide th
 |:--: |:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Present final presentation | Tyler, Jameson, Nick, Ian |
 | Finalize Personal Information input fields on signup | Ian |
 | Work on linking APIs through LynxMasters API | Ian |
 | Create user session upon login | Ian |
