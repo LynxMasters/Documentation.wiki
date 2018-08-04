@@ -819,12 +819,6 @@ Team LynxMasters is creating a social media hub application that will provide th
 |:--: |:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-| Finalize Personal Information input fields on signup | Ian |
-| Work on linking APIs through LynxMasters API | Ian |
-| Create user session upon login | Ian |
-| Finish homepage information (developer info, footer info, legal notice / privacy info) | Jameson |
-| Finish stickynav functionality / work on Contact Us functionality | Jameson |
-| Start on profile page layout / functionality | Jameson |
 
 ### Budget - Planned Time/Actual Time
 
