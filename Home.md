@@ -76,6 +76,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 ![mid](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ver1.1.png)
 ![bottom](https://github.com/LynxMasters/Documentation/blob/master/Week1/images/ve1.2.png)
 
+# Style Guide
+![StyleGuide](https://github.com/LynxMasters/Documentation/blob/master/Week2/Stylesheet%20(1).jpg)
+
 ### Contributors
 |  [![Nick Monty](https://i.imgur.com/zzcGOku.png?1)](https://github.com/nmonty9) | [![Tyler Corwin](https://avatars1.githubusercontent.com/u/22626343?s=80&v=4)](https://github.com/tylerdcorwin) | [![ianarsenault](https://avatars2.githubusercontent.com/u/12011826?s=80&v=4&s=40)](https://github.com/ianarsenault)  |  [![j-arsenault](https://avatars0.githubusercontent.com/u/11837811?s=80&v=4)](https://github.com/j-arsenault)   |
 | :--:|:--:|:--: | :--: |
