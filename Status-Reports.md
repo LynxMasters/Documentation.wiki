@@ -875,14 +875,15 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Nicholas Montalbano | |  
 | Jameson Arsenault | |  
 | Tyler Corwin |  |  
-| Ian Arsenault |  |  
+| Ian Arsenault | 18 |  
 
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-
+| Completed Link Accounts Component - Linking/Unlinking social media accounts from profile | Ian, Nick |
+| Added card animations for  linked unlinked accounts + progress loaders while linked account info is loading | Ian |
 
 ### Task for Next Week - Owner
 
@@ -890,7 +891,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 |:--: |:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
-
+| Work on directives for navigation buttons | Ian |
+| Work on creating user authenticated state upon login | Ian |
+| Work on clearing user info upon logout | Ian |
 
 ### Budget - Planned Time/Actual Time
 
