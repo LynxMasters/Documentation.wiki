@@ -872,7 +872,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 # Week Fourteen
 | Team Members  | Hours Worked |   
 | :--:|:--:|
-| Nicholas Montalbano | |  
+| Nicholas Montalbano | 20 |  
 | Jameson Arsenault | 14 |  
 | Tyler Corwin |  |  
 | Ian Arsenault | 18 |  
@@ -883,6 +883,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Completed Link Accounts Component - Linking/Unlinking social media accounts from profile | Ian, Nick |
+| Completed automatic refreshing of tokens when they expire  | Ian, Nick |
 | Added card animations for  linked unlinked accounts + progress loaders while linked account info is loading | Ian |
 | Fixed the FAB button so it only appears when the bottom nav is stickied | Jameson |
 | Finished the footer / privacy policy / legal disclaimer | Jameson |
