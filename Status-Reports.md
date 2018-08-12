@@ -873,7 +873,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | |  
-| Jameson Arsenault | |  
+| Jameson Arsenault | 14 |  
 | Tyler Corwin |  |  
 | Ian Arsenault | 18 |  
 
@@ -884,6 +884,10 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Completed Link Accounts Component - Linking/Unlinking social media accounts from profile | Ian, Nick |
 | Added card animations for  linked unlinked accounts + progress loaders while linked account info is loading | Ian |
+| Fixed the FAB button so it only appears when the bottom nav is stickied | Jameson |
+| Finished the footer / privacy policy / legal disclaimer | Jameson |
+| Created base layout for Account Management | Jameson |
+| Created the Midterm PP slides | Jameson, Tyler, Ian, Nick |
 
 ### Task for Next Week - Owner
 
@@ -894,6 +898,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Work on directives for navigation buttons | Ian |
 | Work on creating user authenticated state upon login | Ian |
 | Work on clearing user info upon logout | Ian |
+| Finish Account Management page and edit functionality | Jameson |
+| Work on getting Contact Us working | Jameson |
 
 ### Budget - Planned Time/Actual Time
 
