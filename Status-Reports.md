@@ -953,7 +953,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Completed login redirect functionality (determine whether user needs to link accounts) | Ian |
-| Started work on Authenticated state management with Vuex | Ian |
+| Completed work on Authenticated state management with Vuex | Ian |
+| Added wildcard route and 404 Page not Found component | Ian |
 
 ### Task for Next Week - Owner
 
