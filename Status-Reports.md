@@ -940,6 +940,69 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 
 # Week Fifteen
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano |  |  
+| Jameson Arsenault |  |  
+| Tyler Corwin |  |  
+| Ian Arsenault | 10 |  
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Completed login redirect functionality (determine whether user needs to link accounts) | Ian |
+| Started work on Authenticated state management with Vuex | Ian |
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week | Task Owner |
+|:--: |:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Work on directives for navigation buttons | Ian |
+| Work on creating user authenticated state upon login | Ian |
+| Work on clearing user info upon logout | Ian & Nick |
+| Work on getting Contact Us working | Jameson |
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 506 | 3494 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API integration | Ranges from High - Low |
+| API access token expiration | Med |
+| Projects own Api & Services | Low |
+| API Security | Low |
+| API rate limits | Low |
+| User Email Verification | Low |
+| General Overview: Twitter's API now charges for upgraded usage, (the free plan only allows users to grab data that's 7 days old).  We will be drafting an email to see if we can gain access to a higher level on a "Student Pass".  The API endpoints for all services are starting to change, so we need to make sure that we're staying up to date on all of the proposed and current changes that have been implemented to ensure data population.  We have been working on different aspects of the project using different repo's on github to develop each section cleanly.  However we need to start combining the repo's onto one main one to make sure that all of the different aspects connect correctly so there will be some risk involved with time spent vs usability. | Medium |
+| Json Web Token Vulnerabilities | Medium to High |
+
+
+
+### Overdue Tasks
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
+
+
 # Week Sixteen
 # Week Seventeen
 # Week Eighteen
