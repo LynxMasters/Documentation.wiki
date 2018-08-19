@@ -945,7 +945,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Nicholas Montalbano |  |  
 | Jameson Arsenault |  |  
 | Tyler Corwin |  |  
-| Ian Arsenault | 10 |  
+| Ian Arsenault | 16 |  
 
 ### Tasks Accomplished this past week - Owner
 | Completed Tasks  | Task Owner |   
