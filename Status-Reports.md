@@ -944,7 +944,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | :--:|:--:|
 | Nicholas Montalbano |  |  
 | Jameson Arsenault |  |  
-| Tyler Corwin |  |  
+| Tyler Corwin | 12 |  
 | Ian Arsenault | 16 |  
 
 ### Tasks Accomplished this past week - Owner
@@ -955,6 +955,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Completed login redirect functionality (determine whether user needs to link accounts) | Ian |
 | Completed work on Authenticated state management with Vuex | Ian |
 | Added wildcard route and 404 Page not Found component | Ian |
+| Added base styles, fonts, and colors | Tyler |
+| Configuring styles | Tyler |
 
 ### Task for Next Week - Owner
 
