@@ -943,7 +943,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 10 |  
-| Jameson Arsenault |  |  
+| Jameson Arsenault | 10 |  
 | Tyler Corwin | 12 |  
 | Ian Arsenault | 16 |  
 
@@ -956,6 +956,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Completed work on Authenticated state management with Vuex | Ian |
 | Reversed encryption process with JWTs | Nick |
 | Added wildcard route and 404 Page not Found component | Ian |
+| Re-styled the Account Management page to match the Profile page so the UI is simple | Jameson |
+| Starting to get the Account Management page pulling user data | Jameson |
 | Added base styles, fonts, and colors | Tyler |
 | Configuring styles | Tyler |
 
@@ -967,12 +969,14 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Work on Twitch feed component + live stream cards | Ian |
 | Work on getting Contact Us working | Jameson |
+| Finish up the Account Management Page | Jameson | 
+| Add to the Landing Page | Tyler |
 
 ### Budget - Planned Time/Actual Time
 
 | Planned Time | Actual Time | Remaining Hours in Budget |
 |:--: |:--:| :--:|  
-| 4000 | 506 | 3494 | 
+| 4000 | 554| 3446 | 
 
 ### Project Risks
 
