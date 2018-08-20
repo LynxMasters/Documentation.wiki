@@ -942,7 +942,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 # Week Fifteen
 | Team Members  | Hours Worked |   
 | :--:|:--:|
-| Nicholas Montalbano |  |  
+| Nicholas Montalbano | 10 |  
 | Jameson Arsenault |  |  
 | Tyler Corwin | 12 |  
 | Ian Arsenault | 16 |  
@@ -954,6 +954,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | Completed login redirect functionality (determine whether user needs to link accounts) | Ian |
 | Completed work on Authenticated state management with Vuex | Ian |
+| Reversed encryption process with JWTs | Nick |
 | Added wildcard route and 404 Page not Found component | Ian |
 | Added base styles, fonts, and colors | Tyler |
 | Configuring styles | Tyler |
