@@ -1010,6 +1010,58 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 
 # Week Sixteen
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | |  
+| Jameson Arsenault |  |  
+| Tyler Corwin |  |  
+| Ian Arsenault | 3 |  
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| | |
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week | Task Owner |
+|:--: |:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| | |
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 554| 3446 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API Security | Low |
+| Loading all assets from external services (video, images, gifs) | High |
+| Creating Lynxmasters Users network (follower/following) | Medium |
+
+
+### Overdue Tasks
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
+
 # Week Seventeen
 # Week Eighteen
 # Week Nineteen
