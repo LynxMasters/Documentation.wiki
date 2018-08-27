@@ -1012,7 +1012,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 # Week Sixteen
 | Team Members  | Hours Worked |   
 | :--:|:--:|
-| Nicholas Montalbano | |  
+| Nicholas Montalbano | 15 |  
 | Jameson Arsenault |  |  
 | Tyler Corwin |  |  
 | Ian Arsenault | 3 |  
@@ -1021,6 +1021,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Completed Tasks  | Task Owner |   
 | :--:|:--:|
 | Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Worked on vuex, and state-management | Nick |
 | Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
 | | |
 
