@@ -20,7 +20,7 @@ Below are weekly status reports including project timelines, status updates on p
 * [Week Seventeen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-seventeen)
 * [Week Eighteen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-eighteen)
 * [Week Nineteen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-nineteen)
-* [Week Twenty](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-twenty)
+
 
 # Project Summary
 Team LynxMasters is creating a social media hub application that will provide the ability to aggregate multiple social media platforms to one place. Allowing users to interact, like, comment, add friends, link accounts, and post to the users selected social media accounts. 
@@ -1068,6 +1068,64 @@ Team LynxMasters is creating a social media hub application that will provide th
 | None | N/A |
 
 # Week Seventeen
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | |  
+| Jameson Arsenault | |  
+| Tyler Corwin | |  
+| Ian Arsenault | 11 |  
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Setup application server + added ssl certificates + configured nginx | Ian |
+| Route all www to non-www https://lynxmasters.com/ | Ian |
+| Began writing deploy script to automate deployments with zero downtime | Ian |
+
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week | Task Owner |
+|:--: |:--:|
+| Continue to gather knowledge on Twitter, Reddit, Twitch APIs | Tyler, Nick, Jameson |
+| Continue learning Vue.js | Jameson, Nick, Ian, Tyler |
+| Finish writing deployment script | Ian |
+| Deploy our first test release to production https://lynxmasters.com to allow user testing | Ian |
+| Fix profile redirect issue when users have no accounts linked | Ian |
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 598 | 3402 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API Security | Low |
+| Loading all assets from external services (video, images, gifs) | High |
+| Creating Lynxmasters Users network (follower/following) | Medium |
+
+
+### Overdue Tasks
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
+
+
 # Week Eighteen
 # Week Nineteen
-# Week Twenty
+
