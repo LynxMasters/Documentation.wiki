@@ -1070,9 +1070,9 @@ Team LynxMasters is creating a social media hub application that will provide th
 # Week Seventeen
 | Team Members  | Hours Worked |   
 | :--:|:--:|
-| Nicholas Montalbano | |  
+| Nicholas Montalbano | 15 |  
 | Jameson Arsenault | |  
-| Tyler Corwin | |  
+| Tyler Corwin | 10 |  
 | Ian Arsenault | 11 |  
 
 ### Tasks Accomplished this past week - Owner
@@ -1083,6 +1083,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Setup application server + added ssl certificates + configured nginx | Ian |
 | Route all www to non-www https://lynxmasters.com/ | Ian |
 | Began writing deploy script to automate deployments with zero downtime | Ian |
+| Cleaning up front end designs | Tyler |
+| Working on Search functionality | Nick, Ian |
 
 
 ### Task for Next Week - Owner
