@@ -1071,7 +1071,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | 15 |  
-| Jameson Arsenault | |  
+| Jameson Arsenault | 8 |  
 | Tyler Corwin | 10 |  
 | Ian Arsenault | 11 |  
 
@@ -1084,6 +1084,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Route all www to non-www https://lynxmasters.com/ | Ian |
 | Began writing deploy script to automate deployments with zero downtime | Ian |
 | Cleaning up front end designs | Tyler |
+| Added ability to update email in account management page | Jameson |
 | Working on Search functionality | Nick, Ian |
 
 
@@ -1096,12 +1097,13 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Finish writing deployment script | Ian |
 | Deploy our first test release to production https://lynxmasters.com to allow user testing | Ian |
 | Fix profile redirect issue when users have no accounts linked | Ian |
+| Finish Account Management page updates | Jameson |
 
 ### Budget - Planned Time/Actual Time
 
 | Planned Time | Actual Time | Remaining Hours in Budget |
 |:--: |:--:| :--:|  
-| 4000 | 598 | 3402 | 
+| 4000 | 642 | 3358 | 
 
 ### Project Risks
 
