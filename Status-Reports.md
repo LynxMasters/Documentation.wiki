@@ -1133,7 +1133,7 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Team Members  | Hours Worked |   
 | :--:|:--:|
 | Nicholas Montalbano | |  
-| Jameson Arsenault | |  
+| Jameson Arsenault | 16 |  
 | Tyler Corwin | |  
 | Ian Arsenault | 20 |  
 
@@ -1146,6 +1146,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Fixed https security issues throughout site | Nick, Ian, Tyler, Jameson |
 | Successfully deployed MongoDB Ubuntu server hosted on AWS | Nick |
 | Successfully deployed API and UI on Ubuntu server hosted on Digital Ocean | Ian |
+| Did a lot of code reviews, and merging Saturday/Sunday during our test release | Jameson, Ian, Tyler, Nick |
+| Added the ability to update your email on the account page, fixed icon sizing issues | Jameson |
 
 ### Task for Next Week - Owner
 
@@ -1154,7 +1156,6 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Fix profile redirect issue when users have no accounts linked | Ian |
 | Implement search capabilities for lynxmasters members | Ian, Nick, Tyler Jameson |
 | Implement ability to view other members profiles | Nick, Ian, Tyler, Jameson |
-
 | Finish Account Management page updates | Jameson |
 
 ### Budget - Planned Time/Actual Time
