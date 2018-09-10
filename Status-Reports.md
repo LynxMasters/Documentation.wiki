@@ -1144,8 +1144,8 @@ Team LynxMasters is creating a social media hub application that will provide th
 | Wrote deploy script to automate deployments with zero downtime | Ian |
 | Deployed project for QA testing https://lynxmasters.com/ | Ian |
 | Fixed https security issues throughout site | Nick, Ian, Tyler, Jameson |
-| Successfully deployed MongoDB Ubuntu server on AWS | Nick |
-| Successfully deployed API and UI on Ubuntu server on Digital Ocean | Ian |
+| Successfully deployed MongoDB Ubuntu server hosted on AWS | Nick |
+| Successfully deployed API and UI on Ubuntu server hosted on Digital Ocean | Ian |
 
 ### Task for Next Week - Owner
 
