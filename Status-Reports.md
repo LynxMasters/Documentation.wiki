@@ -1131,5 +1131,62 @@ Team LynxMasters is creating a social media hub application that will provide th
 
 
 # Week Eighteen
-# Week Nineteen
+| Team Members  | Hours Worked |   
+| :--:|:--:|
+| Nicholas Montalbano | |  
+| Jameson Arsenault | |  
+| Tyler Corwin | |  
+| Ian Arsenault | 20 |  
+
+### Tasks Accomplished this past week - Owner
+| Completed Tasks  | Task Owner |   
+| :--:|:--:|
+| Squashed bugs all day Sunday | Tyler, Nick, Ian, Jameson | 
+| Wrote deploy script to automate deployments with zero downtime | Ian |
+| Deployed project for QA testing https://lynxmasters.com/ | Ian |
+| Fixed https security issues throughout site | Nick, Ian, Tyler, Jameson |
+| Successfully deployed MongoDB Ubuntu server on AWS | Nick |
+| Successfully deployed API and UI on Ubuntu server on Digital Ocean | Ian |
+
+### Task for Next Week - Owner
+
+| Planned Tasks for Next Week | Task Owner |
+|:--: |:--:|
+| Fix profile redirect issue when users have no accounts linked | Ian |
+| Implement search capabilities for lynxmasters members | Ian, Nick, Tyler Jameson |
+| Implement ability to view other members profiles | Nick, Ian, Tyler, Jameson |
+
+| Finish Account Management page updates | Jameson |
+
+### Budget - Planned Time/Actual Time
+
+| Planned Time | Actual Time | Remaining Hours in Budget |
+|:--: |:--:| :--:|  
+| 4000 | 642 | 3358 | 
+
+### Project Risks
+
+| Project Risks | Severity (High, Med, Low) |
+|:--: |:--:|
+| API Security | Low |
+| Loading all assets from external services (video, images, gifs) | High |
+| Creating Lynxmasters Users network (follower/following) | Medium |
+
+
+### Overdue Tasks
+| Overdue Tasks |
+| :--: |
+| None |
+
+### Issues
+| Issues |
+| :--: |
+| Instagram and Facebooks API's have been severely crippled by their recent issues with security, and them trying to make their platform more secure. So for now use of those has been decided against |
+
+### Follow Up Actions/Owner
+| Follow Up Actions | Owner |
+| :--: |:--: |
+| None | N/A |
+
+
 
