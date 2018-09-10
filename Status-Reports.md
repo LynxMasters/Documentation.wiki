@@ -19,7 +19,6 @@ Below are weekly status reports including project timelines, status updates on p
 * [Week Sixteen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-sixteen)
 * [Week Seventeen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-seventeen)
 * [Week Eighteen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-eighteen)
-* [Week Nineteen](https://github.com/LynxMasters/Documentation/wiki/Status-Reports#week-nineteen)
 
 
 # Project Summary
